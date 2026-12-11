@@ -18,7 +18,7 @@
 
 I'm an AI Engineer and Technical Advocate at **Jaseci Labs**, where I contributed to building **JacHammer**, an AI coding agent that turns a chat into a running app. I also co-founded **Vestron AI**, and my research on adapting LLMs to low-resource languages is published by IEEE.
 
-First Class Electrical Engineering graduate from the **University of Moratuwa** (CGPA 3.78), based in Sri Lanka.
+First Class Electrical Engineering graduate from the **University of Moratuwa**, based in Sri Lanka.
 
 ## `> featured work`
 
